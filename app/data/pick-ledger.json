@@ -968,6 +968,45 @@
    },
    "recordedAt": "2026-11-27T01:04:56.073Z",
    "updatedAt": "2026-11-27T01:04:56.073Z",
+   "status": "loss",
+   "final": {
+    "home": 17,
+    "away": 27
+   },
+   "actual": 6,
+   "units": -1,
+   "gradedAt": "2026-11-30T01:07:20.541Z"
+  },
+  {
+   "id": "espn-401920687:spread",
+   "eventId": "401920687",
+   "sport": "ncaab",
+   "sportName": "CBB",
+   "espn": "basketball/mens-college-basketball",
+   "market": "spread",
+   "start": "2026-11-30T23:30Z",
+   "matchup": "RID @ CONN",
+   "home": "CONN",
+   "away": "RID",
+   "label": "RID +43.5",
+   "side": "away",
+   "line": 43.5,
+   "odds": -115,
+   "prob": 0.594,
+   "rawProb": 0.666,
+   "edge": 0.059,
+   "score": 514,
+   "book": "DraftKings",
+   "factors": {
+    "sharp": false,
+    "notes": [
+     "KenPom",
+     "3-point volume",
+     "Ball security"
+    ]
+   },
+   "recordedAt": "2026-11-30T01:07:35.454Z",
+   "updatedAt": "2026-11-30T01:07:35.454Z",
    "status": "pending"
   }
  ]
