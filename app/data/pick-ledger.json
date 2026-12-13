@@ -1014,6 +1014,70 @@
    },
    "units": -1,
    "gradedAt": "2026-12-03T07:28:24.253Z"
+  },
+  {
+   "id": "espn-401921769:spread",
+   "eventId": "401921769",
+   "sport": "ncaab",
+   "sportName": "CBB",
+   "espn": "basketball/mens-college-basketball",
+   "market": "spread",
+   "start": "2026-12-13T20:00Z",
+   "matchup": "COPP @ WVU",
+   "home": "WVU",
+   "away": "COPP",
+   "label": "COPP +40.5",
+   "side": "away",
+   "line": 40.5,
+   "odds": -116,
+   "prob": 0.603,
+   "rawProb": 0.681,
+   "edge": 0.066,
+   "score": 544,
+   "book": "DraftKings",
+   "factors": {
+    "sharp": false,
+    "notes": [
+     "KenPom",
+     "3-point volume",
+     "Ball security"
+    ]
+   },
+   "recordedAt": "2026-12-13T05:30:09.455Z",
+   "updatedAt": "2026-12-13T05:30:09.455Z",
+   "status": "pending"
+  },
+  {
+   "id": "espn-401909779:spread",
+   "eventId": "401909779",
+   "sport": "ncaab",
+   "sportName": "CBB",
+   "espn": "basketball/mens-college-basketball",
+   "market": "spread",
+   "start": "2026-12-13T23:00Z",
+   "matchup": "NCCU @ ISU",
+   "home": "ISU",
+   "away": "NCCU",
+   "label": "NCCU +41.5",
+   "side": "away",
+   "line": 41.5,
+   "odds": -112,
+   "prob": 0.601,
+   "rawProb": 0.679,
+   "edge": 0.073,
+   "score": 539,
+   "book": "DraftKings",
+   "factors": {
+    "sharp": false,
+    "notes": [
+     "KenPom",
+     "Ball security",
+     "Ball security"
+    ]
+   },
+   "recordedAt": "2026-12-13T05:30:09.455Z",
+   "updatedAt": "2026-12-13T05:30:09.455Z",
+   "status": "pending"
   }
  ]
 }
