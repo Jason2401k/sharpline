@@ -1045,7 +1045,13 @@
    },
    "recordedAt": "2026-12-13T05:30:09.455Z",
    "updatedAt": "2026-12-13T05:30:09.455Z",
-   "status": "pending"
+   "status": "loss",
+   "final": {
+    "home": 89,
+    "away": 47
+   },
+   "units": -1,
+   "gradedAt": "2026-12-14T22:55:16.322Z"
   },
   {
    "id": "espn-401909779:spread",
@@ -1077,7 +1083,13 @@
    },
    "recordedAt": "2026-12-13T05:30:09.455Z",
    "updatedAt": "2026-12-13T05:30:09.455Z",
-   "status": "pending"
+   "status": "loss",
+   "final": {
+    "home": 93,
+    "away": 42
+   },
+   "units": -1,
+   "gradedAt": "2026-12-14T22:55:16.322Z"
   }
  ]
 }
