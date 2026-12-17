@@ -1090,6 +1090,38 @@
    },
    "units": -1,
    "gradedAt": "2026-12-14T22:55:16.322Z"
+  },
+  {
+   "id": "espn-401909691:spread",
+   "eventId": "401909691",
+   "sport": "ncaab",
+   "sportName": "CBB",
+   "espn": "basketball/mens-college-basketball",
+   "market": "spread",
+   "start": "2026-12-18T01:00Z",
+   "matchup": "GRAM @ DUKE",
+   "home": "DUKE",
+   "away": "GRAM",
+   "label": "GRAM +35.5",
+   "side": "away",
+   "line": 35.5,
+   "odds": -112,
+   "prob": 0.608,
+   "rawProb": 0.698,
+   "edge": 0.08,
+   "score": 563,
+   "book": "Draft Kings",
+   "factors": {
+    "sharp": false,
+    "notes": [
+     "3-point volume",
+     "Ball security",
+     "Ball security"
+    ]
+   },
+   "recordedAt": "2026-12-17T23:16:51.897Z",
+   "updatedAt": "2026-12-17T23:16:51.897Z",
+   "status": "pending"
   }
  ]
 }
