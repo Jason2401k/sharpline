@@ -66,6 +66,13 @@ export function findKenpom(kp, team) {
     const hit = byKey.get(k) || byKey.get(ALIAS[k]) || byKey.get(key(ALIAS[k] || ''));
     if (hit) return hit;
   }
+  // ESPN often drops or adds "State" ("Grambling" vs "Grambling St."); try that last.
+  for (const cand of [team.location, team.shortName]) {
+    if (!cand) continue;
+    const k = key(cand);
+    const hit = byKey.get(`${k}st`) || (k.endsWith('st') ? byKey.get(k.slice(0, -2)) : null);
+    if (hit) return hit;
+  }
   return null;
 }
 

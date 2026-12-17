@@ -58,3 +58,10 @@ test('Southeast Missouri: KenPom drops "St.", Torvik keeps it; both match', asyn
   assert.equal(findKenpom({ teams: [{ name: 'Southeast Missouri' }] }, t)?.name, 'Southeast Missouri');
   assert.equal(findKenpom({ teams: [{ name: 'Southeast Missouri St.' }] }, t)?.name, 'Southeast Missouri St.');
 });
+
+test('ESPN names that drop "State" still match ("Grambling" -> "Grambling St.")', async () => {
+  const { findKenpom } = await import('../src/sources/kenpom.js');
+  const kp = { teams: [{ name: 'Grambling St.' }, { name: 'Michigan' }, { name: 'Michigan St.' }] };
+  assert.equal(findKenpom(kp, { location: 'Grambling', name: 'Grambling Tigers' })?.name, 'Grambling St.');
+  assert.equal(findKenpom(kp, { location: 'Michigan', name: 'Michigan Wolverines' })?.name, 'Michigan', 'exact match wins over adding St.');
+});
